@@ -1,0 +1,10 @@
+.env
+.env.*
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pkl
+*.faiss
+dist/
+build/
